@@ -1,0 +1,1 @@
+const t=new Map;function r(o){if(typeof document>"u")return Promise.resolve();let n=t.get(o);return n||(n=new Promise(s=>{const e=document.createElement("link");e.rel="stylesheet",e.href=`https://fonts.googleapis.com/css2?family=${o}&display=swap`,e.onload=e.onerror=()=>s(),document.head.appendChild(e)}),t.set(o,n)),n}export{r as l};
